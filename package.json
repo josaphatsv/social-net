@@ -1,0 +1,31 @@
+{
+  "name": "social_net",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://josaphatsv.github.io/social-net/",
+  "packageManager": "pnpm@12.10.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "deploy": "pnpm build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.0.1",
+    "@testing-library/user-event": "^14.5.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "gh-pages": "^6.2.0",
+    "jsdom": "^24.1.3",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.8"
+  }
+}

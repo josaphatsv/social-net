@@ -1,0 +1,17 @@
+export function getInitials(name = '') {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) {
+    return 'SN';
+  }
+  if (parts.length === 1) {
+    return parts[0].slice(0, 2).toUpperCase();
+  }
+  return `${parts[0][0]}${parts[1][0]}`.toUpperCase();
+}
+
+export function formatHandle(username, userId) {
+  if (username) {
+    return `@${username.toLowerCase()}`;
+  }
+  return `@usuario${userId ?? ''}`;
+}
